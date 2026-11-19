@@ -1,0 +1,73 @@
+__vite_ssr_exportName__("Boton", () => { try { return Boton } catch {} });
+const __vite_ssr_import_0__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs", {"importedNames":["ChangeDetectionStrategy","Component","computed","input"]});
+const __vite_ssr_import_1__ = await __vite_ssr_import__("/node_modules/@angular/core/fesm2022/core.mjs");
+// src/app/components/boton/boton.ts
+
+
+var _c0 = ["*"];
+var BASE = "inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-6 py-2.5 text-base font-semibold transition-colors focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-primary disabled:cursor-not-allowed disabled:opacity-40";
+var VARIANTS = {
+  primary: "bg-primary text-on-primary hover:bg-primary/90",
+  secondary: "bg-secondary text-on-secondary hover:bg-secondary/90"
+};
+var Boton = class _Boton {
+  variant = (0,__vite_ssr_import_0__.input)(
+    "primary",
+    ...ngDevMode ? [{ debugName: "variant" }] : (
+      /* istanbul ignore next */
+      []
+    )
+  );
+  disabled = (0,__vite_ssr_import_0__.input)(
+    false,
+    ...ngDevMode ? [{ debugName: "disabled" }] : (
+      /* istanbul ignore next */
+      []
+    )
+  );
+  type = (0,__vite_ssr_import_0__.input)(
+    "button",
+    ...ngDevMode ? [{ debugName: "type" }] : (
+      /* istanbul ignore next */
+      []
+    )
+  );
+  classes = (0,__vite_ssr_import_0__.computed)(
+    () => `${BASE} ${VARIANTS[this.variant()]}`,
+    ...ngDevMode ? [{ debugName: "classes" }] : (
+      /* istanbul ignore next */
+      []
+    )
+  );
+  static \u0275fac = function Boton_Factory(__ngFactoryType__) {
+    return new (__ngFactoryType__ || _Boton)();
+  };
+  static \u0275cmp = /* @__PURE__ */ __vite_ssr_import_1__.\u0275\u0275defineComponent({ type: _Boton, selectors: [["app-boton"]], inputs: { variant: [1, "variant"], disabled: [1, "disabled"], type: [1, "type"] }, ngContentSelectors: _c0, decls: 2, vars: 4, consts: [[3, "type", "disabled"]], template: function Boton_Template(rf, ctx) {
+    if (rf & 1) {
+      __vite_ssr_import_1__.\u0275\u0275projectionDef();
+      __vite_ssr_import_1__.\u0275\u0275domElementStart(0, "button", 0);
+      __vite_ssr_import_1__.\u0275\u0275projection(1);
+      __vite_ssr_import_1__.\u0275\u0275domElementEnd();
+    };
+    if (rf & 2) {
+      __vite_ssr_import_1__.\u0275\u0275classMap(ctx.classes());
+      __vite_ssr_import_1__.\u0275\u0275domProperty("type", ctx.type())("disabled", ctx.disabled());
+    }
+  }, encapsulation: 2 });
+};
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_1__.\u0275setClassMetadata(Boton, [{
+    type: __vite_ssr_import_0__.Component,
+    args: [{ selector: "app-boton", changeDetection: __vite_ssr_import_0__.ChangeDetectionStrategy.OnPush, template: '<button [type]="type()" [disabled]="disabled()" [class]="classes()">\n  <ng-content />\n</button>\n', styles: ["/* src/app/components/boton/boton.css */\n"] }]
+  }], null, { variant: [{ type: __vite_ssr_import_1__.Input, args: [{ isSignal: true, alias: "variant", required: false }] }], disabled: [{ type: __vite_ssr_import_1__.Input, args: [{ isSignal: true, alias: "disabled", required: false }] }], type: [{ type: __vite_ssr_import_1__.Input, args: [{ isSignal: true, alias: "type", required: false }] }] });
+})();
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && __vite_ssr_import_1__.\u0275setClassDebugInfo(Boton, { className: "Boton", filePath: "src/app/components/boton/boton.ts", lineNumber: 19 });
+})();
+
+
+//# debugId=622797be-15eb-541b-8d68-3ec29a025e55
+//# sourceMappingURL=chunk-R3IPZ7JG.js.map
+
+//# vitestCache=W3siZmlsZSI6IjEiLCJpZCI6IjEiLCJpbXBvcnRzIjoiMiIsIm1hcHBpbmdzIjpmYWxzZSwiZGVwcyI6IjMiLCJkeW5hbWljRGVwcyI6IjQiLCJzdGF0aWNNb2NrcyI6bnVsbCwiaGFzQ292ZXJhZ2VEYXRhIjpmYWxzZX0sIi9ob21lL25vZWwvaW5zdGl0dXRvL3dyYXBwZXJfL2d5bWZsb3cvYXBwL2NodW5rLVIzSVBaN0pHLmpzIix7InVybHMiOiI1IiwiaWRzIjoiNiJ9LFsiNyJdLFtdLFsiNyJdLHt9LCIvbm9kZV9tb2R1bGVzL0Bhbmd1bGFyL2NvcmUvZmVzbTIwMjIvY29yZS5tanMiXQ==
+//# vitestSourceMap={"version":3,"mappings":"AAAA,CAAA;AAAA;;;;;;AAIA,IAAM,OACJ;AAEF,IAAM,WAAyC;EAC7C,SAAS;EACT,WAAW;;AASP,IAAO,QAAP,MAAO,OAAK;EACP,UAAU;AAAA,IAAoB;;;;;;EAC9B,WAAW;AAAA,IAAM;;;;;;EACjB,OAAO;AAAA,IAAqC;;;;;;EAElC,UAAU;AAAA,IAAS,MAAM,GAAG,IAAI,IAAI,SAAS,KAAK,QAAO,CAAE,CAAC;;;;;;;qCALpE,QAAK;EAAA;+FAAL,QAAK;AAAA;;AClBlB;AACE;AACF;;;AAFgD;AAAxC,wEAAe;;;;;kGDkBV,OAAK;UANjB;uBACW,aAAW,iBAGJ,8CAAwB,QAAM;;;;mGAEpC,OAAK;AAAA","names":[],"ignoreList":[],"sources":["src/app/components/boton/boton.ts","src/app/components/boton/boton.html"],"sourcesContent":["import { ChangeDetectionStrategy, Component, computed, input } from '@angular/core';\n\nexport type BotonVariant = 'primary' | 'secondary';\n\nconst BASE =\n  'inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-6 py-2.5 text-base font-semibold transition-colors focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-primary disabled:cursor-not-allowed disabled:opacity-40';\n\nconst VARIANTS: Record<BotonVariant, string> = {\n  primary: 'bg-primary text-on-primary hover:bg-primary/90',\n  secondary: 'bg-secondary text-on-secondary hover:bg-secondary/90',\n};\n\n@Component({\n  selector: 'app-boton',\n  templateUrl: './boton.html',\n  styleUrl: './boton.css',\n  changeDetection: ChangeDetectionStrategy.OnPush,\n})\nexport class Boton {\n  readonly variant = input<BotonVariant>('primary');\n  readonly disabled = input(false);\n  readonly type = input<'button' | 'submit' | 'reset'>('button');\n\n  protected readonly classes = computed(() => `${BASE} ${VARIANTS[this.variant()]}`);\n}\n","<button [type]=\"type()\" [disabled]=\"disabled()\" [class]=\"classes()\">\n  <ng-content />\n</button>\n"],"file":"/chunk-R3IPZ7JG.js"}
