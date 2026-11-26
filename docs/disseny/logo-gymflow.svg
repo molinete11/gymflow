@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="96" viewBox="0 0 320 96" font-family="Inter, DejaVu Sans, sans-serif">
+  <rect x="8" y="16" width="64" height="64" rx="16" fill="#0B6E4F"/>
+  <rect x="22" y="30" width="36" height="8" rx="4" fill="#FFFFFF"/>
+  <rect x="22" y="44" width="36" height="8" rx="4" fill="#FFFFFF"/>
+  <rect x="22" y="58" width="22" height="8" rx="4" fill="#FFFFFF"/>
+  <text x="88" y="62" font-size="32" font-weight="700" fill="#1C1B1F">GymFlow</text>
+  <text x="88" y="82" font-size="12" fill="#5C5F63" letter-spacing="0.4">CLUB ESPORTIU TURÓ</text>
+</svg>

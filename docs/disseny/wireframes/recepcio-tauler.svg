@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" font-family="Inter, DejaVu Sans, sans-serif">
+<rect width="1440" height="900" fill="#F4F4F4"/>
+<rect x="0" y="0" width="248" height="900" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<line x1="248" y1="0" x2="248" y2="900" stroke="#C9C9C9" stroke-width="1"/>
+<rect x="24" y="24" width="27.2" height="27.2" rx="6.8" fill="#C9C9C9" stroke="#9A9A9A" stroke-width="1"/>
+<rect x="29.95" y="29.95" width="15.299999999999999" height="3.4" rx="2" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="29.95" y="36.75" width="15.299999999999999" height="3.4" rx="2" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="29.95" y="43.55" width="8.5" height="3.4" rx="2" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="61.4" y="42.7" font-size="17.0" fill="#2E2E2E" font-weight="700" text-anchor="start">GymFlow</text>
+<text x="24" y="92" font-size="12" fill="#6B6B6B" font-weight="600" text-anchor="start" letter-spacing="0.4">NAVEGACIÓ PRINCIPAL</text>
+<rect x="12" y="96" width="224" height="44" rx="10" fill="#E6E6E6" stroke="none" stroke-width="1"/>
+<rect x="12" y="96" width="4" height="44" rx="2" fill="#2E2E2E" stroke="none" stroke-width="1"/>
+<circle cx="38" cy="118" r="9" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<text x="60" y="124" font-size="16" fill="#2E2E2E" font-weight="600" text-anchor="start">Tauler</text>
+<circle cx="38" cy="166" r="9" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<text x="60" y="172" font-size="16" fill="#2E2E2E" font-weight="normal" text-anchor="start">Socis</text>
+<circle cx="38" cy="214" r="9" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<text x="60" y="220" font-size="16" fill="#2E2E2E" font-weight="normal" text-anchor="start">Calendari</text>
+<circle cx="38" cy="262" r="9" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<text x="60" y="268" font-size="16" fill="#2E2E2E" font-weight="normal" text-anchor="start">Accessos</text>
+<text x="24" y="772" font-size="12" fill="#6B6B6B" font-weight="600" text-anchor="start" letter-spacing="0.4">SESSIÓ</text>
+<circle cx="40" cy="812" r="18" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<rect x="68" y="804" width="96" height="8" rx="4" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<rect x="68" y="820" width="67.19999999999999" height="8" rx="4" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<text x="68" y="848" font-size="13" fill="#6B6B6B" font-weight="normal" text-anchor="start">Tanca la sessió</text>
+<rect x="248" y="0" width="1192" height="88" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<line x1="248" y1="88" x2="1440" y2="88" stroke="#C9C9C9" stroke-width="1"/>
+<text x="280" y="32" font-size="12" fill="#6B6B6B" font-weight="600" text-anchor="start" letter-spacing="0.4">TAULER</text>
+<text x="280" y="64" font-size="26" fill="#2E2E2E" font-weight="700" text-anchor="start">Bon dia, Rosa</text>
+<circle cx="1332" cy="44" r="20" fill="#E6E6E6" stroke="#9A9A9A" stroke-width="1"/>
+<text x="1332" y="50" font-size="18" fill="#6B6B6B" font-weight="700" text-anchor="middle">?</text>
+<circle cx="1392" cy="44" r="20" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<text x="1392" y="50" font-size="13" fill="#FFFFFF" font-weight="700" text-anchor="middle">RC</text>
+<text x="1360" y="64" font-size="11" fill="#6B6B6B" font-weight="normal" text-anchor="middle">Rosa</text>
+<text x="280" y="124" font-size="14" fill="#6B6B6B" font-weight="normal" text-anchor="start">Resum del dia · Dijous, 19 de novembre</text>
+<rect x="280" y="152" width="236" height="120" rx="14" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<text x="300" y="182" font-size="13" fill="#6B6B6B" font-weight="600" text-anchor="start">Socis actius</text>
+<text x="300" y="228" font-size="32" fill="#2E2E2E" font-weight="700" text-anchor="start">1.200</text>
+<text x="300" y="254" font-size="12" fill="#6B6B6B" font-weight="normal" text-anchor="start">+12 aquest mes</text>
+<rect x="548" y="152" width="236" height="120" rx="14" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<text x="568" y="182" font-size="13" fill="#6B6B6B" font-weight="600" text-anchor="start">Reserves avui</text>
+<text x="568" y="228" font-size="32" fill="#2E2E2E" font-weight="700" text-anchor="start">86</text>
+<text x="568" y="254" font-size="12" fill="#6B6B6B" font-weight="normal" text-anchor="start">72 % d'ocupació</text>
+<rect x="816" y="152" width="236" height="120" rx="14" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<text x="836" y="182" font-size="13" fill="#6B6B6B" font-weight="600" text-anchor="start">Inasistències</text>
+<text x="836" y="228" font-size="32" fill="#2E2E2E" font-weight="700" text-anchor="start">4</text>
+<text x="836" y="254" font-size="12" fill="#6B6B6B" font-weight="normal" text-anchor="start">-2 respecte ahir</text>
+<rect x="1084" y="152" width="236" height="120" rx="14" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<text x="1104" y="182" font-size="13" fill="#6B6B6B" font-weight="600" text-anchor="start">Accessos</text>
+<text x="1104" y="228" font-size="32" fill="#2E2E2E" font-weight="700" text-anchor="start">143</text>
+<text x="1104" y="254" font-size="12" fill="#6B6B6B" font-weight="normal" text-anchor="start">fins a les 10:30</text>
+<rect x="280" y="304" width="740" height="548" rx="16" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<text x="304" y="340" font-size="20" fill="#2E2E2E" font-weight="700" text-anchor="start">Properes classes</text>
+<text x="996" y="340" font-size="13" fill="#6B6B6B" font-weight="normal" text-anchor="end">Veure calendari</text>
+<rect x="304" y="360" width="692" height="40" rx="8" fill="#E6E6E6" stroke="none" stroke-width="1"/>
+<text x="320" y="385" font-size="11" fill="#6B6B6B" font-weight="700" text-anchor="start" letter-spacing="0.5">HORA</text>
+<text x="416" y="385" font-size="11" fill="#6B6B6B" font-weight="700" text-anchor="start" letter-spacing="0.5">CLASSE</text>
+<text x="616" y="385" font-size="11" fill="#6B6B6B" font-weight="700" text-anchor="start" letter-spacing="0.5">SALA</text>
+<text x="720" y="385" font-size="11" fill="#6B6B6B" font-weight="700" text-anchor="start" letter-spacing="0.5">OCUPACIÓ</text>
+<text x="884" y="385" font-size="11" fill="#6B6B6B" font-weight="700" text-anchor="start" letter-spacing="0.5">ESTAT</text>
+<line x1="304" y1="416" x2="996" y2="416" stroke="#E6E6E6" stroke-width="1"/>
+<text x="320" y="456" font-size="16" fill="#2E2E2E" font-weight="700" text-anchor="start">10:00</text>
+<text x="416" y="456" font-size="16" fill="#2E2E2E" font-weight="normal" text-anchor="start">Ioga</text>
+<text x="616" y="456" font-size="14" fill="#6B6B6B" font-weight="normal" text-anchor="start">Sala 1</text>
+<rect x="720" y="440" width="140" height="12" rx="6" fill="#E6E6E6" stroke="none" stroke-width="1"/>
+<rect x="720" y="440" width="112.0" height="12" rx="6" fill="#C9C9C9" stroke="none" stroke-width="1"/>
+<text x="884" y="456" font-size="13" fill="#6B6B6B" font-weight="normal" text-anchor="start">12 places</text>
+<text x="996" y="456" font-size="20" fill="#6B6B6B" font-weight="normal" text-anchor="end">›</text>
+<line x1="304" y1="484" x2="996" y2="484" stroke="#E6E6E6" stroke-width="1"/>
+<text x="320" y="524" font-size="16" fill="#2E2E2E" font-weight="700" text-anchor="start">11:00</text>
+<text x="416" y="524" font-size="16" fill="#2E2E2E" font-weight="normal" text-anchor="start">Spinning</text>
+<text x="616" y="524" font-size="14" fill="#6B6B6B" font-weight="normal" text-anchor="start">Sala 2</text>
+<rect x="720" y="508" width="140" height="12" rx="6" fill="#E6E6E6" stroke="none" stroke-width="1"/>
+<rect x="720" y="508" width="140.0" height="12" rx="6" fill="#C9C9C9" stroke="none" stroke-width="1"/>
+<rect x="878" y="500" width="78" height="28" rx="14" fill="#E6E6E6" stroke="none" stroke-width="1"/>
+<text x="917.0" y="519" font-size="12" fill="#2E2E2E" font-weight="700" text-anchor="middle">Ple</text>
+<text x="996" y="524" font-size="20" fill="#6B6B6B" font-weight="normal" text-anchor="end">›</text>
+<line x1="304" y1="552" x2="996" y2="552" stroke="#E6E6E6" stroke-width="1"/>
+<text x="320" y="592" font-size="16" fill="#2E2E2E" font-weight="700" text-anchor="start">12:00</text>
+<text x="416" y="592" font-size="16" fill="#2E2E2E" font-weight="normal" text-anchor="start">Pilates</text>
+<text x="616" y="592" font-size="14" fill="#6B6B6B" font-weight="normal" text-anchor="start">Sala 1</text>
+<rect x="720" y="576" width="140" height="12" rx="6" fill="#E6E6E6" stroke="none" stroke-width="1"/>
+<rect x="720" y="576" width="77.0" height="12" rx="6" fill="#C9C9C9" stroke="none" stroke-width="1"/>
+<text x="884" y="592" font-size="13" fill="#6B6B6B" font-weight="normal" text-anchor="start">9 places</text>
+<text x="996" y="592" font-size="20" fill="#6B6B6B" font-weight="normal" text-anchor="end">›</text>
+<line x1="304" y1="620" x2="996" y2="620" stroke="#E6E6E6" stroke-width="1"/>
+<text x="320" y="660" font-size="16" fill="#2E2E2E" font-weight="700" text-anchor="start">17:30</text>
+<text x="416" y="660" font-size="16" fill="#2E2E2E" font-weight="normal" text-anchor="start">Funcional</text>
+<text x="616" y="660" font-size="14" fill="#6B6B6B" font-weight="normal" text-anchor="start">Sala 3</text>
+<rect x="720" y="644" width="140" height="12" rx="6" fill="#E6E6E6" stroke="none" stroke-width="1"/>
+<rect x="720" y="644" width="49.0" height="12" rx="6" fill="#C9C9C9" stroke="none" stroke-width="1"/>
+<text x="884" y="660" font-size="13" fill="#6B6B6B" font-weight="normal" text-anchor="start">14 places</text>
+<text x="996" y="660" font-size="20" fill="#6B6B6B" font-weight="normal" text-anchor="end">›</text>
+<line x1="304" y1="688" x2="996" y2="688" stroke="#E6E6E6" stroke-width="1"/>
+<text x="320" y="728" font-size="16" fill="#2E2E2E" font-weight="700" text-anchor="start">18:30</text>
+<text x="416" y="728" font-size="16" fill="#2E2E2E" font-weight="normal" text-anchor="start">Zumba</text>
+<text x="616" y="728" font-size="14" fill="#6B6B6B" font-weight="normal" text-anchor="start">Sala 2</text>
+<rect x="720" y="712" width="140" height="12" rx="6" fill="#E6E6E6" stroke="none" stroke-width="1"/>
+<rect x="720" y="712" width="100.8" height="12" rx="6" fill="#C9C9C9" stroke="none" stroke-width="1"/>
+<text x="884" y="728" font-size="13" fill="#6B6B6B" font-weight="normal" text-anchor="start">7 places</text>
+<text x="996" y="728" font-size="20" fill="#6B6B6B" font-weight="normal" text-anchor="end">›</text>
+<line x1="304" y1="756" x2="996" y2="756" stroke="#E6E6E6" stroke-width="1"/>
+<text x="320" y="796" font-size="16" fill="#2E2E2E" font-weight="700" text-anchor="start">19:30</text>
+<text x="416" y="796" font-size="16" fill="#2E2E2E" font-weight="normal" text-anchor="start">Spinning</text>
+<text x="616" y="796" font-size="14" fill="#6B6B6B" font-weight="normal" text-anchor="start">Sala 2</text>
+<rect x="720" y="780" width="140" height="12" rx="6" fill="#E6E6E6" stroke="none" stroke-width="1"/>
+<rect x="720" y="780" width="126.0" height="12" rx="6" fill="#C9C9C9" stroke="none" stroke-width="1"/>
+<text x="884" y="796" font-size="13" fill="#6B6B6B" font-weight="normal" text-anchor="start">3 places</text>
+<text x="996" y="796" font-size="20" fill="#6B6B6B" font-weight="normal" text-anchor="end">›</text>
+<rect x="1044" y="304" width="368" height="260" rx="16" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<text x="1068" y="340" font-size="20" fill="#2E2E2E" font-weight="700" text-anchor="start">Accessos recents</text>
+<circle cx="1084" cy="378" r="11" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<rect x="1106" y="371" width="150" height="8" rx="4" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<rect x="1106" y="384" width="90" height="6" rx="3" fill="#E6E6E6" stroke="none" stroke-width="1"/>
+<text x="1388" y="381" font-size="11" fill="#6B6B6B" font-weight="normal" text-anchor="end">10:20</text>
+<circle cx="1084" cy="416" r="11" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<rect x="1106" y="409" width="150" height="8" rx="4" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<rect x="1106" y="422" width="90" height="6" rx="3" fill="#E6E6E6" stroke="none" stroke-width="1"/>
+<text x="1388" y="419" font-size="11" fill="#6B6B6B" font-weight="normal" text-anchor="end">10:21</text>
+<circle cx="1084" cy="454" r="11" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<rect x="1106" y="447" width="150" height="8" rx="4" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<rect x="1106" y="460" width="90" height="6" rx="3" fill="#E6E6E6" stroke="none" stroke-width="1"/>
+<text x="1388" y="457" font-size="11" fill="#6B6B6B" font-weight="normal" text-anchor="end">10:22</text>
+<circle cx="1084" cy="492" r="11" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<rect x="1106" y="485" width="150" height="8" rx="4" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<rect x="1106" y="498" width="90" height="6" rx="3" fill="#E6E6E6" stroke="none" stroke-width="1"/>
+<text x="1388" y="495" font-size="11" fill="#6B6B6B" font-weight="normal" text-anchor="end">10:23</text>
+<circle cx="1084" cy="530" r="11" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<rect x="1106" y="523" width="150" height="8" rx="4" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<rect x="1106" y="536" width="90" height="6" rx="3" fill="#E6E6E6" stroke="none" stroke-width="1"/>
+<text x="1388" y="533" font-size="11" fill="#6B6B6B" font-weight="normal" text-anchor="end">10:24</text>
+<rect x="1044" y="584" width="368" height="268" rx="16" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<text x="1068" y="620" font-size="20" fill="#2E2E2E" font-weight="700" text-anchor="start">Avisos</text>
+<rect x="1068" y="654" width="320" height="42" rx="8" fill="#F0F0F0" stroke="none" stroke-width="1"/>
+<circle cx="1088" cy="675" r="10" fill="#C9C9C9" stroke="none" stroke-width="1"/>
+<text x="1108" y="680" font-size="12" fill="#2E2E2E" font-weight="normal" text-anchor="start">2 quotes per renovar</text>
+<rect x="1068" y="712" width="320" height="42" rx="8" fill="#F0F0F0" stroke="none" stroke-width="1"/>
+<circle cx="1088" cy="733" r="10" fill="#C9C9C9" stroke="none" stroke-width="1"/>
+<text x="1108" y="738" font-size="12" fill="#2E2E2E" font-weight="normal" text-anchor="start">Sala 3 en manteniment</text>
+<rect x="1068" y="770" width="320" height="42" rx="8" fill="#F0F0F0" stroke="none" stroke-width="1"/>
+<circle cx="1088" cy="791" r="10" fill="#C9C9C9" stroke="none" stroke-width="1"/>
+<text x="1108" y="796" font-size="12" fill="#2E2E2E" font-weight="normal" text-anchor="start">Falten monitors dijous</text>
+</svg>

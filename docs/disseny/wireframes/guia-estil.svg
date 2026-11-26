@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500" font-family="Inter, DejaVu Sans, sans-serif">
+<rect width="1200" height="1500" fill="#FFFFFF"/>
+<text x="64" y="84" font-size="40" fill="#1C1B1F" font-weight="700" text-anchor="start">GymFlow · Guia d'estil</text>
+<text x="64" y="116" font-size="17" fill="#5C5F63" font-weight="normal" text-anchor="start">Colors per rol, tipografia, espaiat i estats dels controls · WCAG 2.2 AA</text>
+<text x="64" y="180" font-size="24" fill="#1C1B1F" font-weight="700" text-anchor="start">Logotip</text>
+<rect x="64" y="204" width="64" height="64" rx="16" fill="#0B6E4F" stroke="none" stroke-width="1"/>
+<rect x="78" y="218" width="36" height="8" rx="4" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="78" y="232" width="36" height="8" rx="4" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="78" y="246" width="22" height="8" rx="4" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="148" y="236" font-size="32" fill="#1C1B1F" font-weight="700" text-anchor="start">GymFlow</text>
+<text x="148" y="260" font-size="14" fill="#5C5F63" font-weight="normal" text-anchor="start">Club Esportiu Turó</text>
+<text x="420" y="232" font-size="14" fill="#5C5F63" font-weight="normal" text-anchor="start">Versió principal sobre fons clar</text>
+<rect x="420" y="246" width="64" height="40" rx="10" fill="#1C1B1F" stroke="none" stroke-width="1"/>
+<text x="492" y="272" font-size="14" fill="#5C5F63" font-weight="normal" text-anchor="start">Versió reduïda / icona</text>
+<text x="700" y="232" font-size="14" fill="#5C5F63" font-weight="normal" text-anchor="start">No deformar · no girar · no canviar colors</text>
+<text x="64" y="330" font-size="24" fill="#1C1B1F" font-weight="700" text-anchor="start">Paleta de colors</text>
+<rect x="64" y="360" width="184" height="72" rx="12" fill="#0B6E4F" stroke="#D0CEC8" stroke-width="1"/>
+<text x="64" y="456" font-size="15" fill="#1C1B1F" font-weight="700" text-anchor="start">primary</text>
+<text x="64" y="476" font-size="13" fill="#5C5F63" font-weight="normal" text-anchor="start">#0B6E4F</text>
+<text x="64" y="494" font-size="12" fill="#5C5F63" font-weight="normal" text-anchor="start">Acció principal</text>
+<rect x="284" y="360" width="184" height="72" rx="12" fill="#FFFFFF" stroke="#D0CEC8" stroke-width="1"/>
+<text x="284" y="456" font-size="15" fill="#1C1B1F" font-weight="700" text-anchor="start">onPrimary</text>
+<text x="284" y="476" font-size="13" fill="#5C5F63" font-weight="normal" text-anchor="start">#FFFFFF</text>
+<text x="284" y="494" font-size="12" fill="#5C5F63" font-weight="normal" text-anchor="start">Text sobre primary</text>
+<rect x="504" y="360" width="184" height="72" rx="12" fill="#FF7A3D" stroke="#D0CEC8" stroke-width="1"/>
+<text x="504" y="456" font-size="15" fill="#1C1B1F" font-weight="700" text-anchor="start">secondary</text>
+<text x="504" y="476" font-size="13" fill="#5C5F63" font-weight="normal" text-anchor="start">#FF7A3D</text>
+<text x="504" y="494" font-size="12" fill="#5C5F63" font-weight="normal" text-anchor="start">Acció secundària</text>
+<rect x="724" y="360" width="184" height="72" rx="12" fill="#1C1B1F" stroke="#D0CEC8" stroke-width="1"/>
+<text x="724" y="456" font-size="15" fill="#1C1B1F" font-weight="700" text-anchor="start">onSecondary</text>
+<text x="724" y="476" font-size="13" fill="#5C5F63" font-weight="normal" text-anchor="start">#1C1B1F</text>
+<text x="724" y="494" font-size="12" fill="#5C5F63" font-weight="normal" text-anchor="start">Text sobre secondary</text>
+<rect x="944" y="360" width="184" height="72" rx="12" fill="#FAFAF7" stroke="#D0CEC8" stroke-width="1"/>
+<text x="944" y="456" font-size="15" fill="#1C1B1F" font-weight="700" text-anchor="start">surface</text>
+<text x="944" y="476" font-size="13" fill="#5C5F63" font-weight="normal" text-anchor="start">#FAFAF7</text>
+<text x="944" y="494" font-size="12" fill="#5C5F63" font-weight="normal" text-anchor="start">Fons de l'app</text>
+<rect x="64" y="510" width="184" height="72" rx="12" fill="#1C1B1F" stroke="#D0CEC8" stroke-width="1"/>
+<text x="64" y="606" font-size="15" fill="#1C1B1F" font-weight="700" text-anchor="start">onSurface</text>
+<text x="64" y="626" font-size="13" fill="#5C5F63" font-weight="normal" text-anchor="start">#1C1B1F</text>
+<text x="64" y="644" font-size="12" fill="#5C5F63" font-weight="normal" text-anchor="start">Text normal</text>
+<rect x="284" y="510" width="184" height="72" rx="12" fill="#E7E5DF" stroke="#D0CEC8" stroke-width="1"/>
+<text x="284" y="606" font-size="15" fill="#1C1B1F" font-weight="700" text-anchor="start">surfaceVariant</text>
+<text x="284" y="626" font-size="13" fill="#5C5F63" font-weight="normal" text-anchor="start">#E7E5DF</text>
+<text x="284" y="644" font-size="12" fill="#5C5F63" font-weight="normal" text-anchor="start">Fons de suport</text>
+<rect x="504" y="510" width="184" height="72" rx="12" fill="#74777F" stroke="#D0CEC8" stroke-width="1"/>
+<text x="504" y="606" font-size="15" fill="#1C1B1F" font-weight="700" text-anchor="start">outline</text>
+<text x="504" y="626" font-size="13" fill="#5C5F63" font-weight="normal" text-anchor="start">#74777F</text>
+<text x="504" y="644" font-size="12" fill="#5C5F63" font-weight="normal" text-anchor="start">Vores i separadors</text>
+<rect x="724" y="510" width="184" height="72" rx="12" fill="#B3261E" stroke="#D0CEC8" stroke-width="1"/>
+<text x="724" y="606" font-size="15" fill="#1C1B1F" font-weight="700" text-anchor="start">error</text>
+<text x="724" y="626" font-size="13" fill="#5C5F63" font-weight="normal" text-anchor="start">#B3261E</text>
+<text x="724" y="644" font-size="12" fill="#5C5F63" font-weight="normal" text-anchor="start">Errors</text>
+<rect x="944" y="510" width="184" height="72" rx="12" fill="#1B5E20" stroke="#D0CEC8" stroke-width="1"/>
+<text x="944" y="606" font-size="15" fill="#1C1B1F" font-weight="700" text-anchor="start">success</text>
+<text x="944" y="626" font-size="13" fill="#5C5F63" font-weight="normal" text-anchor="start">#1B5E20</text>
+<text x="944" y="644" font-size="12" fill="#5C5F63" font-weight="normal" text-anchor="start">Confirmació</text>
+<text x="64" y="700" font-size="24" fill="#1C1B1F" font-weight="700" text-anchor="start">Tipografia · Inter</text>
+<text x="64" y="752" font-size="12" fill="#5C5F63" font-weight="normal" text-anchor="start">Display · 36 px · 700</text>
+<text x="64" y="792" font-size="36" fill="#1C1B1F" font-weight="700" text-anchor="start">Entrena millor</text>
+<text x="64" y="840" font-size="12" fill="#5C5F63" font-weight="normal" text-anchor="start">Headline · 28 px · 700</text>
+<text x="64" y="876" font-size="28" fill="#1C1B1F" font-weight="700" text-anchor="start">La teva propera classe</text>
+<text x="64" y="918" font-size="12" fill="#5C5F63" font-weight="normal" text-anchor="start">Title · 22 px · 600</text>
+<text x="64" y="952" font-size="22" fill="#1C1B1F" font-weight="600" text-anchor="start">Reserves de la setmana</text>
+<text x="64" y="994" font-size="12" fill="#5C5F63" font-weight="normal" text-anchor="start">Body · 16 px · 400</text>
+<text x="64" y="1024" font-size="16" fill="#1C1B1F" font-weight="normal" text-anchor="start">Spinning · Dimarts 19:00 · Sala 2</text>
+<text x="64" y="1064" font-size="12" fill="#5C5F63" font-weight="normal" text-anchor="start">Label · 12 px · 600 · majúscules</text>
+<text x="64" y="1090" font-size="12" fill="#1C1B1F" font-weight="600" text-anchor="start" letter-spacing="1.2">PROPERA CLASSE</text>
+<text x="64" y="1150" font-size="24" fill="#1C1B1F" font-weight="700" text-anchor="start">Espaiat · base de 8 px</text>
+<rect x="64" y="1176" width="8" height="24" rx="4" fill="#0B6E4F" stroke="none" stroke-width="1"/>
+<text x="64" y="1224" font-size="13" fill="#5C5F63" font-weight="normal" text-anchor="start">xs · 4 px</text>
+<rect x="224" y="1176" width="16" height="24" rx="4" fill="#0B6E4F" stroke="none" stroke-width="1"/>
+<text x="224" y="1224" font-size="13" fill="#5C5F63" font-weight="normal" text-anchor="start">s · 8 px</text>
+<rect x="384" y="1176" width="32" height="24" rx="4" fill="#0B6E4F" stroke="none" stroke-width="1"/>
+<text x="384" y="1224" font-size="13" fill="#5C5F63" font-weight="normal" text-anchor="start">m · 16 px</text>
+<rect x="544" y="1176" width="48" height="24" rx="4" fill="#0B6E4F" stroke="none" stroke-width="1"/>
+<text x="544" y="1224" font-size="13" fill="#5C5F63" font-weight="normal" text-anchor="start">l · 24 px</text>
+<rect x="704" y="1176" width="64" height="24" rx="4" fill="#0B6E4F" stroke="none" stroke-width="1"/>
+<text x="704" y="1224" font-size="13" fill="#5C5F63" font-weight="normal" text-anchor="start">xl · 32 px</text>
+<rect x="864" y="1176" width="96" height="24" rx="4" fill="#0B6E4F" stroke="none" stroke-width="1"/>
+<text x="864" y="1224" font-size="13" fill="#5C5F63" font-weight="normal" text-anchor="start">2xl · 48 px</text>
+<text x="64" y="1290" font-size="24" fill="#1C1B1F" font-weight="700" text-anchor="start">Controls i estats</text>
+<rect x="64" y="1320" width="180" height="56" rx="28" fill="#0B6E4F" stroke="none" stroke-width="1" opacity="1"/>
+<text x="154" y="1355" font-size="16" fill="#FFFFFF" font-weight="700" text-anchor="middle">Reservar</text>
+<text x="64" y="1402" font-size="13" fill="#5C5F63" font-weight="600" text-anchor="start">Normal</text>
+<rect x="284" y="1320" width="180" height="56" rx="28" fill="#0B6E4F" stroke="none" stroke-width="1" opacity="1"/>
+<text x="374" y="1355" font-size="16" fill="#FFFFFF" font-weight="700" text-anchor="middle">Reservar</text>
+<text x="284" y="1402" font-size="13" fill="#5C5F63" font-weight="600" text-anchor="start">Hover</text>
+<rect x="504" y="1320" width="180" height="56" rx="28" fill="#0B6E4F" stroke="none" stroke-width="1" opacity="1"/>
+<text x="594" y="1355" font-size="16" fill="#FFFFFF" font-weight="700" text-anchor="middle">Reservar</text>
+<rect x="499" y="1315" width="190" height="66" rx="33" fill="none" stroke="#1C1B1F" stroke-width="3"/>
+<text x="504" y="1402" font-size="13" fill="#5C5F63" font-weight="600" text-anchor="start">Focus</text>
+<rect x="724" y="1320" width="180" height="56" rx="28" fill="#0B6E4F" stroke="none" stroke-width="1" opacity="1"/>
+<text x="814" y="1355" font-size="16" fill="#FFFFFF" font-weight="700" text-anchor="middle">Reservar</text>
+<text x="724" y="1402" font-size="13" fill="#5C5F63" font-weight="600" text-anchor="start">Premut</text>
+<rect x="944" y="1320" width="180" height="56" rx="28" fill="#0B6E4F" stroke="none" stroke-width="1" opacity="0.4"/>
+<text x="1034" y="1355" font-size="16" fill="#FFFFFF" font-weight="700" text-anchor="middle">Reservar</text>
+<text x="944" y="1402" font-size="13" fill="#5C5F63" font-weight="600" text-anchor="start">Desactivat</text>
+<text x="64" y="1464" font-size="13" fill="#5C5F63" font-weight="normal" text-anchor="start">Focus visible obligatori (WCAG 2.4.7) · objectius tàctils mínim 24×24 px, recomanat 48×48 px</text>
+</svg>

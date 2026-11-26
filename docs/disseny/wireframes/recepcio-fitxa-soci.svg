@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" font-family="Inter, DejaVu Sans, sans-serif">
+<rect width="1440" height="900" fill="#F4F4F4"/>
+<rect x="0" y="0" width="248" height="900" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<line x1="248" y1="0" x2="248" y2="900" stroke="#C9C9C9" stroke-width="1"/>
+<rect x="24" y="24" width="27.2" height="27.2" rx="6.8" fill="#C9C9C9" stroke="#9A9A9A" stroke-width="1"/>
+<rect x="29.95" y="29.95" width="15.299999999999999" height="3.4" rx="2" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="29.95" y="36.75" width="15.299999999999999" height="3.4" rx="2" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="29.95" y="43.55" width="8.5" height="3.4" rx="2" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="61.4" y="42.7" font-size="17.0" fill="#2E2E2E" font-weight="700" text-anchor="start">GymFlow</text>
+<text x="24" y="92" font-size="12" fill="#6B6B6B" font-weight="600" text-anchor="start" letter-spacing="0.4">NAVEGACIÓ PRINCIPAL</text>
+<circle cx="38" cy="118" r="9" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<text x="60" y="124" font-size="16" fill="#2E2E2E" font-weight="normal" text-anchor="start">Tauler</text>
+<rect x="12" y="144" width="224" height="44" rx="10" fill="#E6E6E6" stroke="none" stroke-width="1"/>
+<rect x="12" y="144" width="4" height="44" rx="2" fill="#2E2E2E" stroke="none" stroke-width="1"/>
+<circle cx="38" cy="166" r="9" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<text x="60" y="172" font-size="16" fill="#2E2E2E" font-weight="600" text-anchor="start">Socis</text>
+<circle cx="38" cy="214" r="9" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<text x="60" y="220" font-size="16" fill="#2E2E2E" font-weight="normal" text-anchor="start">Calendari</text>
+<circle cx="38" cy="262" r="9" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<text x="60" y="268" font-size="16" fill="#2E2E2E" font-weight="normal" text-anchor="start">Accessos</text>
+<text x="24" y="772" font-size="12" fill="#6B6B6B" font-weight="600" text-anchor="start" letter-spacing="0.4">SESSIÓ</text>
+<circle cx="40" cy="812" r="18" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<rect x="68" y="804" width="96" height="8" rx="4" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<rect x="68" y="820" width="67.19999999999999" height="8" rx="4" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<text x="68" y="848" font-size="13" fill="#6B6B6B" font-weight="normal" text-anchor="start">Tanca la sessió</text>
+<rect x="248" y="0" width="1192" height="88" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<line x1="248" y1="88" x2="1440" y2="88" stroke="#C9C9C9" stroke-width="1"/>
+<text x="280" y="32" font-size="12" fill="#6B6B6B" font-weight="600" text-anchor="start" letter-spacing="0.4">SOCIS / FITXA</text>
+<text x="280" y="64" font-size="26" fill="#2E2E2E" font-weight="700" text-anchor="start">Marta Puig</text>
+<circle cx="1332" cy="44" r="20" fill="#E6E6E6" stroke="#9A9A9A" stroke-width="1"/>
+<text x="1332" y="50" font-size="18" fill="#6B6B6B" font-weight="700" text-anchor="middle">?</text>
+<circle cx="1392" cy="44" r="20" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<text x="1392" y="50" font-size="13" fill="#FFFFFF" font-weight="700" text-anchor="middle">RC</text>
+<text x="1360" y="64" font-size="11" fill="#6B6B6B" font-weight="normal" text-anchor="middle">Rosa</text>
+<rect x="1064" y="108" width="170" height="48" rx="24.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<text x="1149.0" y="137.0" font-size="15" fill="#2E2E2E" font-weight="700" text-anchor="middle">Exporta PDF</text>
+<rect x="1248" y="108" width="164" height="48" rx="24.0" fill="#C9C9C9" stroke="#9A9A9A" stroke-width="1"/>
+<text x="1330.0" y="137.0" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">Edita</text>
+<rect x="280" y="184" width="356" height="624" rx="16" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<circle cx="458" cy="270" r="52" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<text x="458" y="282" font-size="28" fill="#FFFFFF" font-weight="700" text-anchor="middle">MP</text>
+<text x="458" y="360" font-size="24" fill="#2E2E2E" font-weight="700" text-anchor="middle">Marta Puig</text>
+<text x="458" y="388" font-size="13" fill="#6B6B6B" font-weight="normal" text-anchor="middle">Sòcia des del 2021</text>
+<rect x="414" y="408" width="88" height="28" rx="14" fill="#E6E6E6" stroke="none" stroke-width="1"/>
+<text x="458.0" y="427" font-size="12" fill="#2E2E2E" font-weight="700" text-anchor="middle">Activa</text>
+<line x1="304" y1="460" x2="612" y2="460" stroke="#E6E6E6" stroke-width="1"/>
+<text x="304" y="498" font-size="12" fill="#6B6B6B" font-weight="600" text-anchor="start">Correu</text>
+<text x="304" y="520" font-size="15" fill="#2E2E2E" font-weight="normal" text-anchor="start">marta.puig@mail.cat</text>
+<line x1="304" y1="536" x2="612" y2="536" stroke="#E6E6E6" stroke-width="1"/>
+<text x="304" y="560" font-size="12" fill="#6B6B6B" font-weight="600" text-anchor="start">Telèfon</text>
+<text x="304" y="582" font-size="15" fill="#2E2E2E" font-weight="normal" text-anchor="start">612 345 678</text>
+<line x1="304" y1="598" x2="612" y2="598" stroke="#E6E6E6" stroke-width="1"/>
+<text x="304" y="622" font-size="12" fill="#6B6B6B" font-weight="600" text-anchor="start">Quota</text>
+<text x="304" y="644" font-size="15" fill="#2E2E2E" font-weight="normal" text-anchor="start">Mensual · 39 €</text>
+<line x1="304" y1="660" x2="612" y2="660" stroke="#E6E6E6" stroke-width="1"/>
+<text x="304" y="684" font-size="12" fill="#6B6B6B" font-weight="600" text-anchor="start">Alta</text>
+<text x="304" y="706" font-size="15" fill="#2E2E2E" font-weight="normal" text-anchor="start">12/09/2021</text>
+<line x1="304" y1="722" x2="612" y2="722" stroke="#E6E6E6" stroke-width="1"/>
+<text x="304" y="780" font-size="12" fill="#6B6B6B" font-weight="600" text-anchor="start" letter-spacing="0.4">NOTES DE RECEPCIÓ</text>
+<rect x="304" y="796" width="280" height="8" rx="4" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<rect x="304" y="812" width="196.0" height="8" rx="4" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<rect x="656" y="184" width="360" height="170" rx="16" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<text x="680" y="222" font-size="13" fill="#6B6B6B" font-weight="600" text-anchor="start">Quota</text>
+<text x="680" y="266" font-size="28" fill="#2E2E2E" font-weight="700" text-anchor="start">39 € / mes</text>
+<text x="680" y="296" font-size="12" fill="#6B6B6B" font-weight="normal" text-anchor="start">Següent cobrament: 1 de desembre</text>
+<rect x="680" y="322" width="288" height="8" rx="4" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<rect x="1044" y="184" width="368" height="170" rx="16" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<text x="1068" y="222" font-size="13" fill="#6B6B6B" font-weight="600" text-anchor="start">Assistència</text>
+<text x="1068" y="266" font-size="28" fill="#2E2E2E" font-weight="700" text-anchor="start">18 classes</text>
+<text x="1068" y="296" font-size="12" fill="#6B6B6B" font-weight="normal" text-anchor="start">Aquest mes · 92 % d'assistència</text>
+<rect x="1068" y="322" width="296" height="8" rx="4" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<rect x="656" y="378" width="360" height="190" rx="16" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<text x="680" y="416" font-size="13" fill="#6B6B6B" font-weight="600" text-anchor="start">Propera reserva</text>
+<text x="680" y="460" font-size="28" fill="#2E2E2E" font-weight="700" text-anchor="start">Spinning</text>
+<text x="680" y="490" font-size="12" fill="#6B6B6B" font-weight="normal" text-anchor="start">Dimarts 19:00 · Sala 2</text>
+<rect x="680" y="516" width="288" height="8" rx="4" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<rect x="1044" y="378" width="368" height="190" rx="16" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<text x="1068" y="416" font-size="13" fill="#6B6B6B" font-weight="600" text-anchor="start">Objectiu</text>
+<text x="1068" y="460" font-size="28" fill="#2E2E2E" font-weight="700" text-anchor="start">3 / 4</text>
+<text x="1068" y="490" font-size="12" fill="#6B6B6B" font-weight="normal" text-anchor="start">Classes aquesta setmana</text>
+<rect x="1068" y="516" width="296" height="8" rx="4" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<rect x="656" y="596" width="756" height="212" rx="16" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<text x="680" y="634" font-size="18" fill="#2E2E2E" font-weight="700" text-anchor="start">Últimes assistències</text>
+<circle cx="696" cy="668" r="7" fill="#C9C9C9" stroke="none" stroke-width="1"/>
+<text x="716" y="673" font-size="13" fill="#2E2E2E" font-weight="normal" text-anchor="start">Ioga</text>
+<text x="920" y="673" font-size="12" fill="#6B6B6B" font-weight="normal" text-anchor="start">12/11</text>
+<rect x="1110" y="663" width="190" height="8" rx="4" fill="#E6E6E6" stroke="none" stroke-width="1"/>
+<circle cx="696" cy="702" r="7" fill="#C9C9C9" stroke="none" stroke-width="1"/>
+<text x="716" y="707" font-size="13" fill="#2E2E2E" font-weight="normal" text-anchor="start">Spinning</text>
+<text x="920" y="707" font-size="12" fill="#6B6B6B" font-weight="normal" text-anchor="start">10/11</text>
+<rect x="1110" y="697" width="190" height="8" rx="4" fill="#E6E6E6" stroke="none" stroke-width="1"/>
+<circle cx="696" cy="736" r="7" fill="#C9C9C9" stroke="none" stroke-width="1"/>
+<text x="716" y="741" font-size="13" fill="#2E2E2E" font-weight="normal" text-anchor="start">Pilates</text>
+<text x="920" y="741" font-size="12" fill="#6B6B6B" font-weight="normal" text-anchor="start">08/11</text>
+<rect x="1110" y="731" width="190" height="8" rx="4" fill="#E6E6E6" stroke="none" stroke-width="1"/>
+<circle cx="696" cy="770" r="7" fill="#C9C9C9" stroke="none" stroke-width="1"/>
+<text x="716" y="775" font-size="13" fill="#2E2E2E" font-weight="normal" text-anchor="start">Funcional</text>
+<text x="920" y="775" font-size="12" fill="#6B6B6B" font-weight="normal" text-anchor="start">06/11</text>
+<rect x="1110" y="765" width="190" height="8" rx="4" fill="#E6E6E6" stroke="none" stroke-width="1"/>
+</svg>

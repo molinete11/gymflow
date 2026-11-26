@@ -1,0 +1,17 @@
+{
+  "name": "gymflow",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Plataforma digital del Club Esportiu Turó",
+  "scripts": {
+    "test": "jest"
+  },
+  "jest": {
+    "roots": [
+      "<rootDir>/tests"
+    ]
+  },
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}
