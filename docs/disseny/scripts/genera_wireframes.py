@@ -182,8 +182,8 @@ def mobile_header(svg, title, help_icon=True):
     svg.rect(0, 44, 360, 68, WIRE["bg"])
     svg.text(20, 82, title, 24, WIRE["text"], "700")
     if help_icon:
-        svg.circle(332, 72, 18, WIRE["surface"], WIRE["border"], 1)
-        svg.text(332, 78, "?", 16, WIRE["muted"], "700", anchor="middle")
+        svg.circle(332, 72, 24, WIRE["surface"], WIRE["border"], 1)
+        svg.text(332, 79, "?", 18, WIRE["muted"], "700", anchor="middle")
 
 
 def bottom_nav(svg, active):
@@ -398,8 +398,8 @@ def soci_inici():
     svg.text(136, 260, "Spinning", 24, WIRE["text"], "700")
     svg.text(136, 286, "Dimarts 19:00 · Sala 2", 14, WIRE["muted"])
     badge(svg, 136, 306, "3 places lliures", 132)
-    button(svg, 40, 350, 140, 44, "Reservar")
-    button(svg, 194, 350, 126, 44, "Veure detall", "secondary")
+    button(svg, 40, 350, 140, 48, "Reservar")
+    button(svg, 194, 350, 126, 48, "Veure detall", "secondary")
 
     label(svg, 20, 456, "LA MEVA RUTINA")
     svg.rect(20, 468, 320, 104, WIRE["surface"], WIRE["border"], 1, 16)
@@ -439,25 +439,25 @@ def soci_calendari():
         svg.text(x + 28, 180, d, 12, WIRE["muted"], "600", anchor="middle")
         svg.text(x + 28, 208, n, 20, WIRE["text"], "700", anchor="middle")
 
-    label(svg, 20, 258, "DIMARTS 17")
+    label(svg, 20, 252, "DIMARTS 17")
     classes = [
-        (270, "Ioga", "18:00 · Sala 1", "5 places lliures", "Reservar", "open"),
-        (442, "Spinning", "19:00 · Sala 2", "3 places lliures", "Reservar", "open"),
-        (614, "Pilates", "20:00 · Sala 1", "Plena", "Plena", "full"),
+        (262, "Ioga", "18:00 · Sala 1", "5 places lliures", "Reservar", "open"),
+        (418, "Spinning", "19:00 · Sala 2", "3 places lliures", "Reservar", "open"),
+        (574, "Pilates", "20:00 · Sala 1", "Plena", "Plena", "full"),
     ]
     for y, name, time, places, action, state in classes:
-        svg.rect(20, y, 320, 156, WIRE["surface"], WIRE["border"], 1, 16)
-        svg.rect(36, y + 16, 72, 72, WIRE["fill2"], rx=10)
-        svg.text(72, y + 58, name[:2].upper(), 16, WIRE["surface"], "700", anchor="middle")
-        svg.text(124, y + 38, name, 20, WIRE["text"], "700")
-        svg.text(124, y + 62, time, 13, WIRE["muted"])
+        svg.rect(20, y, 320, 148, WIRE["surface"], WIRE["border"], 1, 16)
+        svg.rect(36, y + 16, 64, 64, WIRE["fill2"], rx=10)
+        svg.text(68, y + 54, name[:2].upper(), 16, WIRE["surface"], "700", anchor="middle")
+        svg.text(116, y + 36, name, 20, WIRE["text"], "700")
+        svg.text(116, y + 58, time, 13, WIRE["muted"])
         if state == "full":
-            svg.circle(132, y + 88, 7, WIRE["fill3"])
-            svg.text(146, y + 93, "Plena · apunta't a la llista d'espera", 12, WIRE["muted"])
-            button(svg, 124, y + 108, 200, 36, "Llista d'espera", "ghost")
+            svg.circle(124, y + 80, 7, WIRE["fill3"])
+            svg.text(138, y + 84, "Plena · apunta't a la llista d'espera", 11, WIRE["muted"])
+            button(svg, 116, y + 96, 200, 48, "Llista d'espera", "ghost")
         else:
-            badge(svg, 124, y + 78, places, 120)
-            button(svg, 214, y + 100, 110, 40, action, "secondary")
+            badge(svg, 116, y + 68, places, 120)
+            button(svg, 214, y + 96, 110, 48, action, "secondary")
     bottom_nav(svg, "Reserves")
     svg.save("soci-calendari")
 

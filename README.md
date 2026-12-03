@@ -27,3 +27,15 @@ Els wireframes es generen amb `python3 docs/disseny/scripts/genera_wireframes.py
 ### Figma
 
 Pendent d'afegir l'enllaç de visualització del fitxer de Figma amb les pàgines **Wireframes**, **Guia d'estil** i **Mockups**.
+
+## Setmana 11 — Jornada de portes obertes
+
+Mockups, prototip navegable i prova d'usabilitat del flux «reservar una classe».
+
+- [Prototip navegable](docs/prototip/index.html) — Inici → Calendari → Confirmació → Reserva feta, amb mode fosc i navegació per teclat.
+- [Informe de la prova d'usabilitat](docs/disseny/04-prova.md)
+- Mockups: [Inici del soci](docs/disseny/mockups/soci-inici.png), [Calendari](docs/disseny/mockups/soci-calendari.png), [Confirmació](docs/disseny/mockups/soci-confirmacio.png), [Reserva feta](docs/disseny/mockups/soci-reserva-feta.png), [Missatges](docs/disseny/mockups/missatges.png) i [Tauler de Recepció](docs/disseny/mockups/recepcio-tauler.png)
+
+Els mockups es generen amb `python3 docs/disseny/scripts/genera_mockups.py` i utilitzen els colors de `docs/disseny/tokens.json` (cap color escrit a mà).
+
+Per obrir el prototip: `python3 -m http.server` des de l'arrel del repositori i visita `http://localhost:8000/docs/prototip/`.
