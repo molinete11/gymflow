@@ -39,3 +39,23 @@ Mockups, prototip navegable i prova d'usabilitat del flux «reservar una classe�
 Els mockups es generen amb `python3 docs/disseny/scripts/genera_mockups.py` i utilitzen els colors de `docs/disseny/tokens.json` (cap color escrit a mà).
 
 Per obrir el prototip: `python3 -m http.server` des de l'arrel del repositori i visita `http://localhost:8000/docs/prototip/`.
+
+## Setmana 12 — Del disseny al codi
+
+Projecte Angular 22 amb Tailwind CSS 4 a [`app/`](app/), generat a partir dels design tokens.
+
+- [Entorn de front-end](docs/front/01-entorn.md) — versions, estructura, comandes i prova de teclat
+- [Prova de teclat](docs/front/prova-teclat.png)
+- [Component botó](app/src/app/components/boto/boto.ts) amb variants `primary`, `secondary` i estat `disabled`
+- [Pàgina d'Inici](app/src/app/app.html) amb el botó tres vegades
+- [`tokens.css`](app/src/tokens.css) generat des de [`docs/disseny/tokens.json`](docs/disseny/tokens.json)
+
+```bash
+cd app
+npm install
+npm start        # http://localhost:4200
+npm run build
+npm test -- --watch=false
+```
+
+`npm start`, `npm run build` i `npm test` regeneren `tokens.css` abans d'executar-se, de manera que el codi sempre parteix del mateix JSON de disseny.
