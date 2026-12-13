@@ -1,9 +1,9 @@
 import { ChangeDetectionStrategy, Component, signal } from '@angular/core';
-import { Boto } from './components/boto/boto';
+import { Boton } from './components/boton/boton';
 
 @Component({
   selector: 'app-root',
-  imports: [Boto],
+  imports: [Boton],
   templateUrl: './app.html',
   styleUrl: './app.css',
   changeDetection: ChangeDetectionStrategy.OnPush,

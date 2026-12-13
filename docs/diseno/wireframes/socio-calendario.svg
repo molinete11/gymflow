@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="800" viewBox="0 0 360 800" font-family="Inter, DejaVu Sans, sans-serif">
+<rect width="360" height="800" fill="#F4F4F4"/>
+<text x="20" y="26" font-size="12" fill="#6B6B6B" font-weight="700" text-anchor="start">9:41</text>
+<rect x="312" y="17" width="24" height="10" rx="3" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<rect x="316" y="19" width="16" height="6" rx="2" fill="#2E2E2E" stroke="none" stroke-width="1"/>
+<rect x="0" y="44" width="360" height="68" rx="0" fill="#F4F4F4" stroke="none" stroke-width="1"/>
+<text x="20" y="82" font-size="24" fill="#2E2E2E" font-weight="700" text-anchor="start">Reservas</text>
+<circle cx="332" cy="72" r="24" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<text x="332" y="79" font-size="18" fill="#6B6B6B" font-weight="700" text-anchor="middle">?</text>
+<text x="20" y="140" font-size="13" fill="#6B6B6B" font-weight="normal" text-anchor="start">Semana del 16 al 22 de noviembre</text>
+<rect x="20" y="156" width="56" height="68" rx="12" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<text x="48" y="180" font-size="12" fill="#6B6B6B" font-weight="600" text-anchor="middle">Lu</text>
+<text x="48" y="208" font-size="20" fill="#2E2E2E" font-weight="700" text-anchor="middle">16</text>
+<rect x="84" y="156" width="56" height="68" rx="12" fill="#E6E6E6" stroke="#9A9A9A" stroke-width="1"/>
+<text x="112" y="180" font-size="12" fill="#6B6B6B" font-weight="600" text-anchor="middle">Ma</text>
+<text x="112" y="208" font-size="20" fill="#2E2E2E" font-weight="700" text-anchor="middle">17</text>
+<rect x="148" y="156" width="56" height="68" rx="12" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<text x="176" y="180" font-size="12" fill="#6B6B6B" font-weight="600" text-anchor="middle">Mi</text>
+<text x="176" y="208" font-size="20" fill="#2E2E2E" font-weight="700" text-anchor="middle">18</text>
+<rect x="212" y="156" width="56" height="68" rx="12" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<text x="240" y="180" font-size="12" fill="#6B6B6B" font-weight="600" text-anchor="middle">Ju</text>
+<text x="240" y="208" font-size="20" fill="#2E2E2E" font-weight="700" text-anchor="middle">19</text>
+<rect x="276" y="156" width="56" height="68" rx="12" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<text x="304" y="180" font-size="12" fill="#6B6B6B" font-weight="600" text-anchor="middle">Vi</text>
+<text x="304" y="208" font-size="20" fill="#2E2E2E" font-weight="700" text-anchor="middle">20</text>
+<text x="20" y="252" font-size="12" fill="#6B6B6B" font-weight="600" text-anchor="start" letter-spacing="0.4">MARTES 17</text>
+<rect x="20" y="262" width="320" height="148" rx="16" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<rect x="36" y="278" width="64" height="64" rx="10" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<text x="68" y="316" font-size="16" fill="#FFFFFF" font-weight="700" text-anchor="middle">YO</text>
+<text x="116" y="298" font-size="20" fill="#2E2E2E" font-weight="700" text-anchor="start">Yoga</text>
+<text x="116" y="320" font-size="13" fill="#6B6B6B" font-weight="normal" text-anchor="start">18:00 · Sala 1</text>
+<rect x="116" y="330" width="120" height="28" rx="14" fill="#E6E6E6" stroke="none" stroke-width="1"/>
+<text x="176.0" y="349" font-size="12" fill="#2E2E2E" font-weight="700" text-anchor="middle">5 plazas libres</text>
+<rect x="214" y="358" width="110" height="48" rx="24.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<text x="269.0" y="387.0" font-size="15" fill="#2E2E2E" font-weight="700" text-anchor="middle">Reservar</text>
+<rect x="20" y="418" width="320" height="148" rx="16" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<rect x="36" y="434" width="64" height="64" rx="10" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<text x="68" y="472" font-size="16" fill="#FFFFFF" font-weight="700" text-anchor="middle">SP</text>
+<text x="116" y="454" font-size="20" fill="#2E2E2E" font-weight="700" text-anchor="start">Spinning</text>
+<text x="116" y="476" font-size="13" fill="#6B6B6B" font-weight="normal" text-anchor="start">19:00 · Sala 2</text>
+<rect x="116" y="486" width="120" height="28" rx="14" fill="#E6E6E6" stroke="none" stroke-width="1"/>
+<text x="176.0" y="505" font-size="12" fill="#2E2E2E" font-weight="700" text-anchor="middle">3 plazas libres</text>
+<rect x="214" y="514" width="110" height="48" rx="24.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<text x="269.0" y="543.0" font-size="15" fill="#2E2E2E" font-weight="700" text-anchor="middle">Reservar</text>
+<rect x="20" y="574" width="320" height="148" rx="16" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<rect x="36" y="590" width="64" height="64" rx="10" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<text x="68" y="628" font-size="16" fill="#FFFFFF" font-weight="700" text-anchor="middle">PI</text>
+<text x="116" y="610" font-size="20" fill="#2E2E2E" font-weight="700" text-anchor="start">Pilates</text>
+<text x="116" y="632" font-size="13" fill="#6B6B6B" font-weight="normal" text-anchor="start">20:00 · Sala 1</text>
+<circle cx="124" cy="654" r="7" fill="#C9C9C9" stroke="none" stroke-width="1"/>
+<text x="138" y="658" font-size="11" fill="#6B6B6B" font-weight="normal" text-anchor="start">Completa · apúntate a la lista de espera</text>
+<rect x="116" y="670" width="200" height="48" rx="24.0" fill="#E6E6E6" stroke="none" stroke-width="1"/>
+<text x="216.0" y="699.0" font-size="15" fill="#6B6B6B" font-weight="700" text-anchor="middle">Lista de espera</text>
+<rect x="0" y="724" width="360" height="76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<line x1="0" y1="724" x2="360" y2="724" stroke="#C9C9C9" stroke-width="1"/>
+<circle cx="48" cy="754" r="9" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<text x="48" y="782" font-size="11" fill="#6B6B6B" font-weight="700" text-anchor="middle">Inicio</text>
+<rect x="96" y="732" width="80" height="60" rx="14" fill="#E6E6E6" stroke="none" stroke-width="1"/>
+<circle cx="136" cy="754" r="9" fill="#C9C9C9" stroke="none" stroke-width="1"/>
+<text x="136" y="782" font-size="11" fill="#2E2E2E" font-weight="700" text-anchor="middle">Reservas</text>
+<circle cx="224" cy="754" r="9" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<text x="224" y="782" font-size="11" fill="#6B6B6B" font-weight="700" text-anchor="middle">Rutina</text>
+<circle cx="312" cy="754" r="9" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<text x="312" y="782" font-size="11" fill="#6B6B6B" font-weight="700" text-anchor="middle">Perfil</text>
+</svg>

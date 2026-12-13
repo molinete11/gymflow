@@ -14,27 +14,27 @@ describe('App', () => {
     return fixture;
   }
 
-  it('should create the app', () => {
+  it('debe crear la aplicación', () => {
     expect(crea().componentInstance).toBeTruthy();
   });
 
-  it('mostra la salutació i la propera classe', () => {
+  it('muestra el saludo y la próxima clase', () => {
     const compiled = crea().nativeElement as HTMLElement;
     expect(compiled.querySelector('h1')?.textContent).toContain('Hola, Marta');
     expect(compiled.textContent).toContain('Spinning');
-    expect(compiled.textContent).toContain('Dimarts 19:00 · Sala 2');
+    expect(compiled.textContent).toContain('Martes 19:00 · Sala 2');
   });
 
-  it('fes servir el component boto tres vegades, amb un estat desactivat', () => {
+  it('usa el componente botón tres veces, con un estado desactivado', () => {
     const compiled = crea().nativeElement as HTMLElement;
-    expect(compiled.querySelectorAll('app-boto').length).toBeGreaterThanOrEqual(3);
-    expect(compiled.querySelector('app-boto button[disabled]')).toBeTruthy();
+    expect(compiled.querySelectorAll('app-boton').length).toBeGreaterThanOrEqual(3);
+    expect(compiled.querySelector('app-boton button[disabled]')).toBeTruthy();
   });
 
-  it('canvia entre mode clar i mode fosc', () => {
+  it('cambia entre modo claro y modo oscuro', () => {
     const fixture = crea();
     const compiled = fixture.nativeElement as HTMLElement;
-    const toggle = compiled.querySelector('button[aria-label="Activa el mode fosc"]') as HTMLButtonElement;
+    const toggle = compiled.querySelector('button[aria-label="Activar el modo oscuro"]') as HTMLButtonElement;
 
     toggle.click();
     fixture.detectChanges();

@@ -2,7 +2,7 @@
   "name": "gymflow",
   "version": "1.0.0",
   "private": true,
-  "description": "Plataforma digital del Club Esportiu Turó",
+  "description": "Plataforma digital del Club Deportivo Turó",
   "scripts": {
     "test": "jest"
   },

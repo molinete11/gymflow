@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="800" viewBox="0 0 360 800" font-family="Inter, DejaVu Sans, sans-serif">
+<rect width="360" height="800" fill="#F4F4F4"/>
+<text x="20" y="26" font-size="12" fill="#6B6B6B" font-weight="700" text-anchor="start">9:41</text>
+<rect x="312" y="17" width="24" height="10" rx="3" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<rect x="316" y="19" width="16" height="6" rx="2" fill="#2E2E2E" stroke="none" stroke-width="1"/>
+<rect x="0" y="44" width="360" height="68" rx="0" fill="#F4F4F4" stroke="none" stroke-width="1"/>
+<text x="20" y="82" font-size="24" fill="#2E2E2E" font-weight="700" text-anchor="start">GymFlow</text>
+<circle cx="332" cy="72" r="24" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<text x="332" y="79" font-size="18" fill="#6B6B6B" font-weight="700" text-anchor="middle">?</text>
+<text x="20" y="140" font-size="26" fill="#2E2E2E" font-weight="700" text-anchor="start">Hola, Marta</text>
+<text x="20" y="164" font-size="14" fill="#6B6B6B" font-weight="normal" text-anchor="start">Jueves, 19 de noviembre</text>
+<text x="20" y="204" font-size="12" fill="#6B6B6B" font-weight="600" text-anchor="start" letter-spacing="0.4">PRÓXIMA CLASE</text>
+<rect x="20" y="216" width="320" height="196" rx="18" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<rect x="40" y="236" width="80" height="80" rx="12" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<text x="80" y="282" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle">SP</text>
+<text x="136" y="260" font-size="24" fill="#2E2E2E" font-weight="700" text-anchor="start">Spinning</text>
+<text x="136" y="286" font-size="14" fill="#6B6B6B" font-weight="normal" text-anchor="start">Martes 19:00 · Sala 2</text>
+<rect x="136" y="306" width="132" height="28" rx="14" fill="#E6E6E6" stroke="none" stroke-width="1"/>
+<text x="202.0" y="325" font-size="12" fill="#2E2E2E" font-weight="700" text-anchor="middle">3 plazas libres</text>
+<rect x="40" y="350" width="140" height="48" rx="24.0" fill="#C9C9C9" stroke="#9A9A9A" stroke-width="1"/>
+<text x="110.0" y="379.0" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">Reservar</text>
+<rect x="194" y="350" width="126" height="48" rx="24.0" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<text x="257.0" y="379.0" font-size="15" fill="#2E2E2E" font-weight="700" text-anchor="middle">Ver detalle</text>
+<text x="20" y="456" font-size="12" fill="#6B6B6B" font-weight="600" text-anchor="start" letter-spacing="0.4">MI RUTINA</text>
+<rect x="20" y="468" width="320" height="104" rx="16" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<circle cx="52" cy="520" r="20" fill="#E6E6E6" stroke="none" stroke-width="1"/>
+<text x="84" y="514" font-size="16" fill="#2E2E2E" font-weight="600" text-anchor="start">Fuerza · Tren superior</text>
+<text x="84" y="538" font-size="13" fill="#6B6B6B" font-weight="normal" text-anchor="start">4 ejercicios · 30 min</text>
+<text x="320" y="526" font-size="22" fill="#6B6B6B" font-weight="normal" text-anchor="end">›</text>
+<rect x="20" y="596" width="320" height="56" rx="14" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<circle cx="48" cy="624" r="16" fill="#E6E6E6" stroke="none" stroke-width="1"/>
+<text x="80" y="630" font-size="16" fill="#2E2E2E" font-weight="600" text-anchor="start">Modo entrenamiento</text>
+<text x="276" y="607" font-size="12" fill="#6B6B6B" font-weight="600" text-anchor="start" letter-spacing="0.4">FUTURO</text>
+<rect x="308" y="612" width="10" height="16" rx="5" fill="#C9C9C9" stroke="none" stroke-width="1"/>
+<line x1="313" y1="628" x2="313" y2="634" stroke="#6B6B6B" stroke-width="2"/>
+<line x1="306" y1="634" x2="320" y2="634" stroke="#6B6B6B" stroke-width="2"/>
+<circle cx="313" cy="620" r="8" fill="none" stroke="#6B6B6B" stroke-width="1.5"/>
+<text x="20" y="686" font-size="12" fill="#6B6B6B" font-weight="600" text-anchor="start" letter-spacing="0.4">PROGRESO</text>
+<rect x="20" y="720" width="44" height="18" rx="4" fill="#C9C9C9" stroke="none" stroke-width="1"/>
+<rect x="84" y="712" width="44" height="26" rx="4" fill="#C9C9C9" stroke="none" stroke-width="1"/>
+<rect x="148" y="716" width="44" height="22" rx="4" fill="#C9C9C9" stroke="none" stroke-width="1"/>
+<rect x="212" y="704" width="44" height="34" rx="4" fill="#C9C9C9" stroke="none" stroke-width="1"/>
+<rect x="276" y="708" width="44" height="30" rx="4" fill="#C9C9C9" stroke="none" stroke-width="1"/>
+<text x="324" y="740" font-size="11" fill="#6B6B6B" font-weight="normal" text-anchor="end">4 semanas</text>
+<rect x="0" y="724" width="360" height="76" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<line x1="0" y1="724" x2="360" y2="724" stroke="#C9C9C9" stroke-width="1"/>
+<rect x="8" y="732" width="80" height="60" rx="14" fill="#E6E6E6" stroke="none" stroke-width="1"/>
+<circle cx="48" cy="754" r="9" fill="#C9C9C9" stroke="none" stroke-width="1"/>
+<text x="48" y="782" font-size="11" fill="#2E2E2E" font-weight="700" text-anchor="middle">Inicio</text>
+<circle cx="136" cy="754" r="9" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<text x="136" y="782" font-size="11" fill="#6B6B6B" font-weight="700" text-anchor="middle">Reservas</text>
+<circle cx="224" cy="754" r="9" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<text x="224" y="782" font-size="11" fill="#6B6B6B" font-weight="700" text-anchor="middle">Rutina</text>
+<circle cx="312" cy="754" r="9" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<text x="312" y="782" font-size="11" fill="#6B6B6B" font-weight="700" text-anchor="middle">Perfil</text>
+</svg>

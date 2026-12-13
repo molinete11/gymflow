@@ -4,18 +4,13 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const here = dirname(fileURLToPath(import.meta.url));
-const tokensPath = resolve(here, '../../docs/disseny/tokens.json');
+const tokensPath = resolve(here, '../../docs/diseno/tokens.json');
 const outPath = resolve(here, '../src/tokens.css');
 const tokens = JSON.parse(readFileSync(tokensPath, 'utf8'));
 
 const kebab = (value) => value.replace(/[A-Z]/g, (letter) => `-${letter.toLowerCase()}`);
 
-const lines = [
-  '/* Fitxer generat per scripts/genera-tokens.mjs. No l\'editis a mà. */',
-  '/* Font: docs/disseny/tokens.json */',
-  '',
-  '@theme {',
-];
+const lines = ['@theme {'];
 
 for (const [name, value] of Object.entries(tokens.color)) {
   lines.push(`  --color-${kebab(name)}: ${value};`);
@@ -30,7 +25,7 @@ for (const [name, value] of Object.entries(tokens.font.size)) {
   lines.push(`  --text-${kebab(name)}--line-height: ${lineHeight};`);
 }
 
-lines.push('', '  /* Base de 8 px: cada unitat de Tailwind són 4 px. */', '  --spacing: 4px;');
+lines.push('', '  --spacing: 4px;');
 for (const [name, value] of Object.entries(tokens.space)) {
   lines.push(`  --spacing-${kebab(name)}: ${value}px;`);
 }
@@ -41,11 +36,11 @@ for (const [name, value] of Object.entries(tokens.radius)) {
   lines.push(`  --radius-${radiusNames[name] ?? kebab(name)}: ${value}px;`);
 }
 
-lines.push('}', '', '/* Mode fosc: els mateixos rols, una altra paleta. */', '.dark {');
+lines.push('}', '', '.dark {');
 for (const [name, value] of Object.entries(tokens.colorDark)) {
   lines.push(`  --color-${kebab(name)}: ${value};`);
 }
 lines.push('}', '');
 
 writeFileSync(outPath, lines.join('\n'), 'utf8');
-console.log(`tokens.css generat des de ${tokensPath}`);
+console.log(`tokens.css generado desde ${tokensPath}`);

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" font-family="Inter, DejaVu Sans, sans-serif">
+<rect width="1440" height="900" fill="#F4F4F4"/>
+<rect x="0" y="0" width="680" height="900" rx="0" fill="#D8D8D8" stroke="none" stroke-width="1"/>
+<rect x="64" y="56" width="32.0" height="32.0" rx="8.0" fill="#C9C9C9" stroke="#9A9A9A" stroke-width="1"/>
+<rect x="71.0" y="63.0" width="18.0" height="4.0" rx="2" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="71.0" y="71.0" width="18.0" height="4.0" rx="2" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="71.0" y="79.0" width="10.0" height="4.0" rx="2" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="108.0" y="78.0" font-size="20.0" fill="#2E2E2E" font-weight="700" text-anchor="start">GymFlow</text>
+<text x="64" y="340" font-size="46" fill="#2E2E2E" font-weight="700" text-anchor="start">Entra al club</text>
+<text x="64" y="386" font-size="22" fill="#2E2E2E" font-weight="normal" text-anchor="start">Gestiona socios, clases y accesos</text>
+<text x="64" y="420" font-size="22" fill="#2E2E2E" font-weight="normal" text-anchor="start">desde un solo lugar.</text>
+<rect x="64" y="496" width="360" height="180" rx="16" fill="#E6E6E6" stroke="#9A9A9A" stroke-width="1" stroke-dasharray="8 8"/>
+<text x="84" y="528" font-size="12" fill="#6B6B6B" font-weight="600" text-anchor="start" letter-spacing="0.4">ILUSTRACIÓN / ESPACIO RESERVADO</text>
+<rect x="84" y="552" width="320" height="100" rx="10" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<text x="244" y="608" font-size="14" fill="#6B6B6B" font-weight="normal" text-anchor="middle">Imagen de marca</text>
+<rect x="840" y="150" width="440" height="600" rx="20" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<text x="880" y="226" font-size="30" fill="#2E2E2E" font-weight="700" text-anchor="start">Inicia sesión</text>
+<text x="880" y="256" font-size="15" fill="#6B6B6B" font-weight="normal" text-anchor="start">Utiliza tu cuenta de recepción.</text>
+<text x="880" y="306" font-size="12" fill="#6B6B6B" font-weight="600" text-anchor="start" letter-spacing="0.4">CORREO ELECTRÓNICO</text>
+<rect x="880" y="320" width="360" height="48" rx="10" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<text x="896" y="349.0" font-size="15" fill="#6B6B6B" font-weight="normal" text-anchor="start">nombre@clubturo.es</text>
+<text x="880" y="394" font-size="12" fill="#6B6B6B" font-weight="600" text-anchor="start" letter-spacing="0.4">CONTRASEÑA</text>
+<rect x="880" y="408" width="360" height="48" rx="10" fill="#FFFFFF" stroke="#9A9A9A" stroke-width="1"/>
+<text x="896" y="437.0" font-size="15" fill="#6B6B6B" font-weight="normal" text-anchor="start">••••••••</text>
+<text x="880" y="492" font-size="14" fill="#2E2E2E" font-weight="normal" text-anchor="start">¿Has olvidado la contraseña?</text>
+<rect x="880" y="520" width="360" height="52" rx="26.0" fill="#C9C9C9" stroke="#9A9A9A" stroke-width="1"/>
+<text x="1060.0" y="551.0" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">Entrar</text>
+<line x1="880" y1="610" x2="1240" y2="610" stroke="#C9C9C9" stroke-width="1"/>
+<text x="1060" y="646" font-size="12" fill="#6B6B6B" font-weight="normal" text-anchor="middle">Acceso solo para el personal del club</text>
+<text x="880" y="766" font-size="12" fill="#6B6B6B" font-weight="normal" text-anchor="start" opacity="0.8">Club Deportivo Turó · 2026</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" font-family="Inter, system-ui, sans-serif">
+<rect width="1000" height="640" fill="#F4F3EF"/>
+<text x="48" y="72" font-size="30" fill="#1C1B1F" font-weight="700" text-anchor="start">Mensajes de GymFlow</text>
+<text x="48" y="100" font-size="15" fill="#5C5F63" font-weight="normal" text-anchor="start">Qué ha pasado y qué puede hacer la persona, en una sola idea.</text>
+<text x="48" y="160" font-size="12" fill="#1B5E20" font-weight="700" text-anchor="start" letter-spacing="1">Confirmación</text>
+<rect x="48" y="176" width="904" height="76" rx="16" fill="#FAFAF7" stroke="#00000012" stroke-width="1"/>
+<circle cx="84" cy="214" r="16" fill="#1B5E20" stroke="none" stroke-width="1"/>
+<path d="M 76 214 l 5 5 l 11 -12" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="116" y="209" font-size="16" fill="#1C1B1F" font-weight="600" text-anchor="start">Reserva hecha: Spinning, martes a las 19:00.</text>
+<text x="116" y="231" font-size="12" fill="#5C5F63" font-weight="normal" text-anchor="start">Sala 2. Te recordaremos la clase el mismo día.</text>
+<text x="916" y="220" font-size="13" fill="#0B6E4F" font-weight="700" text-anchor="end">Deshacer</text>
+<text x="48" y="300" font-size="12" fill="#B3261E" font-weight="700" text-anchor="start" letter-spacing="1">Clase completa</text>
+<rect x="48" y="316" width="904" height="76" rx="16" fill="#FAFAF7" stroke="#00000012" stroke-width="1"/>
+<circle cx="84" cy="354" r="16" fill="#B3261E1F" stroke="none" stroke-width="1"/>
+<path d="M 84 345 l 8 15 h -16 z" fill="none" stroke="#B3261E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="116" y="349" font-size="16" fill="#1C1B1F" font-weight="600" text-anchor="start">Esta clase está completa. ¿Quieres apuntarte a la lista de espera?</text>
+<text x="116" y="371" font-size="12" fill="#5C5F63" font-weight="normal" text-anchor="start">Si queda una plaza, te avisaremos por correo.</text>
+<text x="916" y="360" font-size="13" fill="#0B6E4F" font-weight="700" text-anchor="end">Apúntame</text>
+<text x="48" y="440" font-size="12" fill="#1C1B1F" font-weight="700" text-anchor="start" letter-spacing="1">Cancelación</text>
+<rect x="48" y="456" width="904" height="132" rx="16" fill="#FAFAF7" stroke="#00000012" stroke-width="1"/>
+<text x="76" y="496" font-size="18" fill="#1C1B1F" font-weight="700" text-anchor="start">¿Quieres anular la reserva de Spinning del martes?</text>
+<text x="76" y="520" font-size="13" fill="#5C5F63" font-weight="normal" text-anchor="start">La plaza quedará libre para otra persona del club.</text>
+<rect x="620" y="524" width="140" height="48" rx="24.0" fill="#FAFAF7" stroke="#74777F" stroke-width="1.5"/>
+<text x="690.0" y="553.0" font-size="14" fill="#1C1B1F" font-weight="700" text-anchor="middle">Volver atrás</text>
+<rect x="776" y="524" width="148" height="48" rx="24.0" fill="#0B6E4F" stroke="none" stroke-width="1"/>
+<text x="850.0" y="553.0" font-size="14" fill="#FFFFFF" font-weight="700" text-anchor="middle">Sí, anular</text>
+</svg>
